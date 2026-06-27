@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The 28 Forbidden Files — A Classified Dossier of the Unexplained</title>
+<!--
+  =========================================================================
+  CHECKOUT LINK: replace every  href="https://ivdesigner.gumroad.com/l/28forbiddenfiles"  with your real payment URL
+  (Hotmart, Stripe, Gumroad, etc.). Nothing else needs to change.
+  =========================================================================
+-->
+<style>
+:root{
+  --black:#0e0c0a;
+  --panel:#16130f;
+  --panel-2:#1c1813;
+  --paper:#e9e1cf;
+  --paper-soft:#cfc4aa;
+  --gray:#9a917f;
+  --red:#8c2a1e;
+  --red-bright:#b5392a;
+  --line:rgba(182,169,138,.22);
+  --gold:#b9a468;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+h1,h2,h3{overflow-wrap:break-word;}
+body{
+  background:var(--black);
+  color:var(--paper);
+  font-family:"Helvetica Neue",Arial,sans-serif;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+.serif{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;}
+.mono{font-family:"Courier New",monospace;}
+
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px;}
+.section{padding:84px 0;}
+.eyebrow{
+  font-family:"Courier New",monospace;
+  font-size:12px;letter-spacing:.42em;text-transform:uppercase;
+  color:var(--red-bright);margin-bottom:18px;
+}
+h1,h2{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:700;letter-spacing:.01em;}
+
+/* ---------------- background texture ---------------- */
+body{
+  background-image:
+    radial-gradient(circle at 15% 8%, rgba(90,70,40,.10), transparent 38%),
+    radial-gradient(circle at 88% 92%, rgba(140,42,30,.10), transparent 42%);
+  background-attachment:fixed;
+}
+
+/* ---------------- top bar ---------------- */
+.topbar{
+  border-bottom:1px solid var(--line);
+  background:rgba(8,7,6,.7);
+  backdrop-filter:blur(4px);
+  position:sticky;top:0;z-index:50;
+}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;}
+.brand{font-family:"Courier New",monospace;letter-spacing:.3em;font-size:12px;color:var(--paper-soft);text-transform:uppercase;}
+.brand b{color:var(--red-bright);}
+.topbar .price-pill{font-family:"Courier New",monospace;font-size:12px;letter-spacing:.2em;color:var(--paper);border:1px solid var(--line);padding:7px 14px;border-radius:2px;}
+
+/* ---------------- buttons ---------------- */
+.btn{
+  display:inline-block;
+  background:var(--red);
+  color:#fff;
+  font-family:"Courier New",monospace;
+  font-weight:bold;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  font-size:15px;
+  text-decoration:none;
+  padding:20px 44px;
+  border:1px solid var(--red-bright);
+  border-radius:3px;
+  box-shadow:0 10px 30px rgba(140,42,30,.35);
+  transition:transform .15s ease, background .2s ease, box-shadow .2s ease;
+  cursor:pointer;
+}
+.btn:hover{background:var(--red-bright);transform:translateY(-2px);box-shadow:0 14px 38px rgba(181,57,42,.45);}
+.btn-meta{font-family:"Courier New",monospace;font-size:12px;letter-spacing:.18em;color:var(--gray);margin-top:14px;}
+
+/* ---------------- hero ---------------- */
+.hero{padding:70px 0 90px;position:relative;}
+.hero-grid{display:grid;grid-template-columns:0.85fr 1.05fr;gap:60px;align-items:center;}
+.hero-cover{position:relative;text-align:center;}
+.hero-cover img{
+  width:100%;max-width:380px;
+  border:1px solid rgba(182,169,138,.25);
+  box-shadow:0 30px 70px rgba(0,0,0,.7);
+  transform:rotate(-1.5deg);
+}
+.stamp{
+  position:absolute;top:-18px;right:8px;
+  font-family:"Courier New",monospace;font-weight:bold;font-size:12px;letter-spacing:.18em;
+  color:var(--red-bright);border:2px solid var(--red-bright);
+  padding:6px 12px;transform:rotate(8deg);background:rgba(14,12,10,.6);
+}
+.hero h1{font-size:50px;line-height:1.08;margin-bottom:22px;}
+.hero h1 .hl{color:var(--red-bright);}
+.hero p.lead{font-size:18px;color:var(--paper-soft);max-width:520px;margin-bottom:34px;}
+.hero .cta-row{display:flex;align-items:center;gap:24px;flex-wrap:wrap;}
+.price-tag{font-family:"Iowan Old Style",Georgia,serif;}
+.price-tag .amount{font-size:40px;font-weight:700;color:var(--paper);}
+.price-tag .label{display:block;font-family:"Courier New",monospace;font-size:11px;letter-spacing:.25em;color:var(--gray);text-transform:uppercase;}
+
+/* ---------------- what's inside ---------------- */
+.divider-label{text-align:center;margin-bottom:54px;}
+.divider-label h2{font-size:34px;margin-bottom:14px;}
+.divider-label p{color:var(--gray);max-width:560px;margin:0 auto;}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.card{
+  background:linear-gradient(180deg,var(--panel-2),var(--panel));
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:30px 26px;
+  position:relative;
+  transition:border-color .2s ease, transform .2s ease;
+}
+.card:hover{border-color:rgba(181,57,42,.5);transform:translateY(-3px);}
+.card .num{font-family:"Courier New",monospace;font-size:12px;letter-spacing:.25em;color:var(--red-bright);margin-bottom:14px;}
+.card h3{font-family:"Iowan Old Style",Georgia,serif;font-size:20px;margin-bottom:8px;color:var(--paper);}
+.card p{font-size:14.5px;color:var(--gray);}
+
+.bg-panel{background:linear-gradient(180deg,rgba(22,19,15,.6),rgba(10,9,7,.6));border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ---------------- product visualization ---------------- */
+.preview-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:56px;align-items:center;}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.shots img{
+  width:100%;height:230px;object-fit:cover;
+  border:5px solid #f4eedd;
+  filter:sepia(.2) contrast(1.03);
+  box-shadow:0 14px 30px rgba(0,0,0,.55);
+}
+.shots img:nth-child(1){transform:rotate(-2deg);}
+.shots img:nth-child(2){transform:rotate(1.5deg);margin-top:18px;}
+.shots img:nth-child(3){transform:rotate(1deg);}
+.shots img:nth-child(4){transform:rotate(-1.5deg);margin-top:-6px;}
+.feature-list{list-style:none;}
+.feature-list li{
+  display:flex;align-items:flex-start;gap:14px;
+  padding:16px 0;border-bottom:1px solid var(--line);
+}
+.feature-list li:last-child{border-bottom:none;}
+.feature-list .ic{color:var(--red-bright);font-family:"Courier New",monospace;font-weight:bold;font-size:16px;line-height:1.5;}
+.feature-list b{display:block;color:var(--paper);font-family:"Iowan Old Style",Georgia,serif;font-size:18px;}
+.feature-list span{color:var(--gray);font-size:14.5px;}
+
+/* ---------------- for whom ---------------- */
+.audience{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:10px;}
+.tag{
+  font-family:"Courier New",monospace;font-size:13px;letter-spacing:.12em;
+  color:var(--paper-soft);background:rgba(28,24,19,.7);
+  border:1px solid var(--line);padding:14px 22px;border-radius:40px;text-transform:uppercase;
+}
+.tag::before{content:"▸ ";color:var(--red-bright);}
+
+/* ---------------- final CTA ---------------- */
+.final{
+  text-align:center;
+  background:
+    linear-gradient(180deg,rgba(140,42,30,.10),transparent 60%),
+    linear-gradient(180deg,var(--panel),var(--black));
+  border-top:1px solid var(--line);
+}
+.final .seal{
+  font-family:"Courier New",monospace;font-size:12px;letter-spacing:.4em;color:var(--red-bright);
+  border:1px solid var(--red);display:inline-block;padding:8px 20px;margin-bottom:28px;
+}
+.final h2{font-size:40px;line-height:1.12;max-width:680px;margin:0 auto 20px;}
+.final p{color:var(--paper-soft);max-width:520px;margin:0 auto 36px;font-size:17px;}
+.final .price-tag{margin-bottom:26px;}
+.final .price-tag .amount{font-size:48px;}
+.guarantee{margin-top:30px;font-family:"Courier New",monospace;font-size:12px;letter-spacing:.15em;color:var(--gray);}
+
+/* ---------------- footer ---------------- */
+footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;}
+footer p{font-family:"Courier New",monospace;font-size:11px;letter-spacing:.2em;color:#6c6555;text-transform:uppercase;}
+
+/* ---------------- responsive ---------------- */
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:40px;text-align:center;}
+  .hero-cover{order:-1;}
+  .hero h1{font-size:38px;}
+  .hero .cta-row{justify-content:center;}
+  .hero p.lead{margin-left:auto;margin-right:auto;}
+  .cards{grid-template-columns:1fr;}
+  .preview-grid{grid-template-columns:1fr;gap:36px;}
+  .section{padding:60px 0;}
+}
+@media (max-width:480px){
+  .hero h1{font-size:31px;}
+  .btn{padding:18px 30px;font-size:13px;letter-spacing:.16em;}
+  .shots img{height:170px;}
+  .final h2{font-size:30px;}
+  .topbar .price-pill{display:none;}
+  .stamp{right:0;top:-14px;font-size:11px;padding:5px 9px;}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">THE&nbsp;28&nbsp;<b>FORBIDDEN</b>&nbsp;FILES</div>
+    <a href="https://ivdesigner.gumroad.com/l/28forbiddenfiles" class="price-pill">$10.00 &middot; GET ACCESS</a>
+  </div>
+</div>
+
+<!-- 1. HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-cover">
+      <span class="stamp">TOP SECRET</span>
+      <img src="imagens/capa.png" alt="The 28 Forbidden Files — ebook cover">
+    </div>
+    <div class="hero-copy">
+      <div class="eyebrow">Classified Archive &middot; 28 Files Enclosed</div>
+      <h1>Some Photographs Were Never <span class="hl">Meant to Be Seen.</span></h1>
+      <p class="lead">A curated dossier of 28 unexplained cases — strange photographs, forgotten records, and discoveries that quietly defy explanation. Open the files and decide for yourself.</p>
+      <div class="cta-row">
+        <a href="https://ivdesigner.gumroad.com/l/28forbiddenfiles" class="btn">Get Instant Access</a>
+        <div class="price-tag">
+          <span class="amount">$10.00</span>
+          <span class="label">One-time &middot; Instant download</span>
+        </div>
+      </div>
+      <div class="btn-meta">Digital PDF &middot; Read on any device &middot; Yours forever</div>
+    </div>
+  </div>
+</header>
+
+<!-- 2. WHAT YOU'LL FIND -->
+<section class="section">
+  <div class="wrap">
+    <div class="divider-label">
+      <div class="eyebrow" style="text-align:center;">Inside the Dossier</div>
+      <h2>What You'll Find</h2>
+      <p>Twenty-eight files, each one a quiet invitation to question what you thought was real.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="num">FILE TYPE 01</div><h3>28 Intriguing Cases</h3><p>A handpicked collection of unsettling stories, presented one file at a time.</p></div>
+      <div class="card"><div class="num">FILE TYPE 02</div><h3>Mysterious Photographs</h3><p>Rare and haunting images that have puzzled viewers for generations.</p></div>
+      <div class="card"><div class="num">FILE TYPE 03</div><h3>Unusual Historical Accounts</h3><p>Forgotten records and strange reports pulled from the margins of history.</p></div>
+      <div class="card"><div class="num">FILE TYPE 04</div><h3>Unexplained Discoveries</h3><p>Findings that experts still struggle to classify or account for.</p></div>
+      <div class="card"><div class="num">FILE TYPE 05</div><h3>Files That Defy Reality</h3><p>Cases that sit just beyond the edge of the ordinary — and refuse to leave.</p></div>
+      <div class="card"><div class="num">FILE TYPE 06</div><h3>One Continuous Read</h3><p>Each file flows straight into the next, like turning pages in a sealed folder.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. PRODUCT VISUALIZATION -->
+<section class="section bg-panel">
+  <div class="wrap preview-grid">
+    <div class="shots">
+      <img src="imagens/03.jpg" alt="Inside page sample">
+      <img src="imagens/16.jpg" alt="Inside page sample">
+      <img src="imagens/14.jpg" alt="Inside page sample">
+      <img src="imagens/24.jpg" alt="Inside page sample">
+    </div>
+    <div>
+      <div class="eyebrow">A Look Inside</div>
+      <h2 style="font-size:32px;margin-bottom:22px;">A Premium Digital Dossier</h2>
+      <ul class="feature-list">
+        <li><span class="ic">✓</span><div><b>Fast, Easy Reading</b><span>Clean typography and short, self-contained files.</span></div></li>
+        <li><span class="ic">✓</span><div><b>Professional Layout</b><span>Designed to feel like a genuine classified archive.</span></div></li>
+        <li><span class="ic">✓</span><div><b>Premium Digital File</b><span>High-resolution images, carefully organized.</span></div></li>
+        <li><span class="ic">✓</span><div><b>Instant Access</b><span>Download immediately after purchase — read anywhere.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4. FOR WHOM -->
+<section class="section">
+  <div class="wrap">
+    <div class="divider-label">
+      <div class="eyebrow" style="text-align:center;">Clearance Granted</div>
+      <h2>Who This Is For</h2>
+      <p>If any of these pull at your curiosity, this archive was made for you.</p>
+    </div>
+    <div class="audience">
+      <span class="tag">Historical Mysteries</span>
+      <span class="tag">Unexplained Cases</span>
+      <span class="tag">Rare Photographs</span>
+      <span class="tag">Giants</span>
+      <span class="tag">Unusual Phenomena</span>
+      <span class="tag">Fascinating Curiosities</span>
+    </div>
+  </div>
+</section>
+
+<!-- 5. FINAL CTA -->
+<section class="section final" id="checkout">
+  <div class="wrap">
+    <div class="seal">DECLASSIFIED FOR YOU</div>
+    <h2>The Files Are Ready. The Only Question Is Whether You'll Open Them.</h2>
+    <p>A carefully selected collection of mysterious archives — assembled in one place, waiting to be explored.</p>
+    <div class="price-tag">
+      <span class="amount">$10.00</span>
+      <span class="label">One-time payment &middot; Instant download</span>
+    </div>
+    <div>
+      <a href="https://ivdesigner.gumroad.com/l/28forbiddenfiles" class="btn">Download Now</a>
+    </div>
+    <div class="guarantee">Secure checkout &middot; Instant access &middot; Read on any device</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>The 28 Forbidden Files &middot; Confidential Archive &middot; &copy; 2026</p>
+  </div>
+</footer>
+
+</body>
+</html>
